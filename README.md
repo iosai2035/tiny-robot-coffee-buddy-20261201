@@ -25,7 +25,7 @@ hearts, and a wooden table ground the scene.
 ```sh
 python3 generate.py          # writes entry.png (1024x1024) next to the script
 python3 generate.py out.png  # writes to the given path instead
-python3 main.py              # entrypoint: runs the generator and writes entry.png
+node main.ts                 # entrypoint: runs the generator and writes entry.png (Node 22, zero dependencies)
 ```
 
 When run by the make.fun harness it also writes `/output/entry.png`.
@@ -47,6 +47,7 @@ downscaled with LANCZOS so every edge is cleanly anti-aliased.
 
 ## Files
 
+- `main.ts` — the graded entrypoint (zero-dependency Node 22 renderer; runs the generator and writes `entry.png`)
 - `generate.py` — the generator (Python + Pillow only)
 - `entry.png` — the generated picture (1024x1024, under 1 MB)
 - `LICENSE` — MIT
