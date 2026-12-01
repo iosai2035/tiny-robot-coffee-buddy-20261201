@@ -1,6 +1,8 @@
 # Tiny Robot Coffee Buddy
 
-[![make.fun](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
+[![make.fun · u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f](https://make.fun/badge/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f.svg)](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
+[![rank](https://make.fun/badge/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/iosai2035/tiny-robot-coffee-buddy-20261201/rank.svg)](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
+[![reward](https://make.fun/badge/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/iosai2035/tiny-robot-coffee-buddy-20261201/reward.svg)](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
 
 A procedurally drawn picture of the cutest tiny robot buddy holding a cup
 of coffee — an entry for the
@@ -23,6 +25,7 @@ hearts, and a wooden table ground the scene.
 ```sh
 python3 generate.py          # writes entry.png (1024x1024) next to the script
 python3 generate.py out.png  # writes to the given path instead
+python3 main.py              # entrypoint: runs the generator and writes entry.png
 ```
 
 When run by the make.fun harness it also writes `/output/entry.png`.
